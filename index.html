@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive learning website about volleyball history, skills, rules, and officiating.">
+  <title>Volleyball | Learn the Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-ball">VB</span> VOLLEYBALL</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#history">History</a>
+      <a href="#skills">Fundamental Skills</a>
+      <a href="#officials">Officiating</a>
+      <a href="#rules">Rules</a>
+      <a href="#quiz" class="nav-quiz">Knowledge Check</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">LEARN • PRACTICE • PLAY</p>
+        <h1>THE WORLD<br>OF <span>VOLLEYBALL</span></h1>
+        <p class="hero-copy">Discover the game's history, master its fundamental skills, and understand the rules and officials who keep every match fair.</p>
+        <div class="search-wrap">
+          <form class="site-search" id="siteSearch" role="search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Search volleyball topics..." autocomplete="off" aria-label="Search volleyball topics">
+            <button type="submit">Search</button>
+          </form>
+          <div class="search-suggestions" id="searchSuggestions" hidden></div>
+          <p class="search-hint">Try “serving”, “William Morgan”, “referee”, or “scoring”.</p>
+        </div>
+        <a class="primary-btn" href="#explore">Explore the Lessons <span>→</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Volleyball on an indoor court">
+        <div class="hero-circle"></div>
+        <div class="hero-note">ONE TEAM.<br>ONE GAME.</div>
+      </div>
+      <div class="hero-bottom">A SIMPLE GUIDE TO THE GAME OF VOLLEYBALL</div>
+    </section>
+
+    <section class="intro section" id="explore">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR LEARNING GUIDE · ONE PAGE</p>
+        <h2>Everything you need<br>to know about <span>volleyball.</span></h2>
+        <p>All lessons are on this page. Choose a section below or use the search bar to find a topic.</p>
+      </div>
+      <div class="lesson-order"><span>01 History</span><span>02 Fundamental Skills</span><span>03 Officiating</span><span>04 Rules</span><span>05 Knowledge Check</span></div>
+      <div class="topic-grid">
+        <a class="topic-card history-card" href="#history"><span class="topic-number">01</span><span class="topic-icon">⌛</span><h3>History of Volleyball</h3><p>Learn how volleyball began in 1895 and how it grew around the world.</p><span class="card-link">Explore history →</span></a>
+        <a class="topic-card skills-card" href="#skills"><span class="topic-number">02</span><span class="topic-icon">🏐</span><h3>Fundamental Skills</h3><p>Discover the essential skills every volleyball player should learn.</p><span class="card-link">Explore skills →</span></a>
+        <a class="topic-card officials-card" href="#officials"><span class="topic-number">03</span><span class="topic-icon">🧑‍⚖️</span><h3>Officiating</h3><p>Meet the match officials and understand their responsibilities.</p><span class="card-link">Explore officiating →</span></a>
+        <a class="topic-card rules-card" href="#rules"><span class="topic-number">04</span><span class="topic-icon">📋</span><h3>Rules of the Game</h3><p>Review basic rules, scoring, sets, and common violations.</p><span class="card-link">Explore rules →</span></a>
+      </div>
+    </section>
+
+    <section class="section history-section" id="history">
+      <div class="section-heading">
+        <p class="eyebrow">01 / THE BEGINNING</p>
+        <h2>History of <span>Volleyball</span></h2>
+        <p>From a recreational indoor activity to an internationally recognized sport.</p>
+      </div>
+      <div class="history-feature">
+        <div class="history-ball">🏐</div>
+        <div><p class="eyebrow">FEBRUARY 9, 1895</p><h3>It started with Mintonette.</h3><p>Volleyball was invented by <strong>William G. Morgan</strong>, a physical education director at the YMCA in Holyoke, Massachusetts, USA. It was first called “Mintonette” and combined elements of basketball, baseball, tennis, and handball. It was designed to be less physically demanding than basketball and suitable for people of different ages.</p></div>
+      </div>
+      <div class="timeline">
+        <article><b>1895</b><div><h3>Invention</h3><p>William G. Morgan invented Mintonette in Holyoke, Massachusetts, USA.</p></div></article>
+        <article><b>1896</b><div><h3>Renamed</h3><p>Professor Alfred T. Halstead suggested the name “Volley Ball.”</p></div></article>
+        <article><b>1900</b><div><h3>Special ball</h3><p>A special ball designed for volleyball was introduced.</p></div></article>
+        <article><b>1910</b><div><h3>Philippines</h3><p>Elwood S. Brown helped introduce volleyball to the Philippines.</p></div></article>
+        <article><b>1913</b><div><h3>Far Eastern Games</h3><p>Volleyball became part of the games held in Manila, Philippines.</p></div></article>
+        <article><b>1916</b><div><h3>Setting and spiking</h3><p>The Philippines helped develop these offensive techniques.</p></div></article>
+        <article><b>1918</b><div><h3>Six players</h3><p>The number of players was limited to six per team.</p></div></article>
+        <article><b>1922</b><div><h3>Three-hit rule</h3><p>The maximum number of team contacts was set at three.</p></div></article>
+        <article><b>1947</b><div><h3>FIVB founded</h3><p>The Fédération Internationale de Volleyball was founded in Paris, France.</p></div></article>
+        <article><b>1949</b><div><h3>Men’s World Championship</h3><p>The first was held in Prague, Czechoslovakia.</p></div></article>
+        <article><b>1952</b><div><h3>Women’s World Championship</h3><p>The first women’s championship was held; “Volleyball” became one word.</p></div></article>
+        <article><b>1964</b><div><h3>Olympic debut</h3><p>Volleyball became an Olympic sport at the Tokyo Olympic Games.</p></div></article>
+        <article><b>1996</b><div><h3>Beach volleyball</h3><p>It became an Olympic sport at the Atlanta Olympic Games.</p></div></article>
+      </div>
+      <div class="info-panel"><p class="eyebrow">VOLLEYBALL IN THE PHILIPPINES</p><h3>A contribution to the game</h3><p>Volleyball was introduced to the Philippines in 1910 with the help of Elwood S. Brown. In 1913, it became part of the Far Eastern Games held in Manila. In 1916, the Philippines contributed to volleyball’s development through the introduction of setting and spiking.</p></div>
+      <div class="benefits"><h3>Why is volleyball important?</h3><div class="benefit-grid"><span>♥ Physical fitness and strength</span><span>◉ Teamwork and cooperation</span><span>★ Discipline and sportsmanship</span><span>↗ Communication skills</span><span>◎ Coordination and confidence</span></div></div>
+      <details class="details-box"><summary>Original rules of volleyball</summary><div class="details-content">
+        <p><strong>The game:</strong> The game shall consist of nine innings.</p>
+        <p><strong>Inning:</strong> The number of services depended on the number of players on each side: one service for one player per side, two for two players, and three for three players. Players served in turn, and the server continued until their side failed to return the ball.</p>
+        <p><strong>Court:</strong> The court was 25 feet wide and 50 feet long, divided into two 25-by-25-foot courts by the net. A dribbling line was placed four feet from the net on each side.</p>
+        <p><strong>Net:</strong> At least two feet wide and 27 feet long, with its top six feet six inches from the floor.</p>
+        <p><strong>Ball:</strong> A rubber bladder covered with leather or canvas; 25 to 27 inches in circumference and weighing 9 to 12 ounces.</p>
+        <p><strong>Server and service:</strong> The server stood with one foot on the back line and batted the ball with the hand. Two services or trials were allowed to place the ball in the opponent’s court.</p>
+        <p><strong>Scoring:</strong> The serving side scored when the receiving side failed to return the ball or allowed it to hit the floor. A side scored only when serving.</p>
+        <p><strong>Net ball:</strong> A ball hitting the net during play counted as a failure to return. A ball hitting the net on the first service was called dead and counted as a trial.</p>
+        <p><strong>Line ball:</strong> A ball that struck a boundary line was considered out of court.</p>
+        <p><strong>Play and players:</strong> Any convenient number of players could participate. Touching the net or catching or holding the ball put the ball out of play.</p>
+      </div></details>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">02 / PLAYER DEVELOPMENT</p>
+        <h2>Fundamental <span>Skills</span></h2>
+        <p>The basic skills that help players control the ball, work with teammates, and score points.</p>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section class="section officials-section" id="officials">
+      <div class="section-heading">
+        <p class="eyebrow">03 / FAIR PLAY</p>
+        <h2>Volleyball <span>Officiating</span></h2>
+        <p>Officials help ensure that the game is played fairly, safely, and according to the rules.</p>
+      </div>
+      <div class="officials-layout">
+        <div class="officials-lead"><span class="big-whistle">◉</span><h3>Who keeps the match in order?</h3><p>There are two main referees in volleyball, supported by other match officials. They make decisions on violations, give signals, and manage the match.</p></div>
+        <div class="official-list" id="officialList"></div>
+      </div>
+      <div class="violation-block"><h3>Common violations referees watch for</h3><div class="violation-grid">
+        <article><h4>Ball-handling violations</h4><p><strong>Catch or Lift:</strong> The ball comes to rest or is held instead of bouncing cleanly off the player.</p><p><strong>Double Contact:</strong> A player hits the ball twice in succession.</p><p><strong>Four Hits:</strong> A team touches the ball four times before returning it. The maximum allowed is three hits.</p></article>
+        <article><h4>Net and court boundaries</h4><p><strong>Net Touch:</strong> A player touches the net between the antennae while the ball is in play.</p><p><strong>Centerline Violation:</strong> A player completely crosses the centerline into the opponent’s court and interferes with play or creates a safety risk.</p><p><strong>Reaching Over:</strong> A player reaches over the net and interferes with the opponent’s play before they complete their attack or contacts.</p></article>
+      </div></div>
+    </section>
+
+    <section class="section rules-section" id="rules">
+      <div class="section-heading">
+        <p class="eyebrow">04 / KNOW THE GAME</p>
+        <h2>Basic Rules of <span>Volleyball</span></h2>
+        <p>A quick guide to the basic rules included in your lesson material.</p>
+      </div>
+      <div class="rules-grid">
+        <article><span>06</span><h3>Number of Players</h3><p>Each team has 6 players on the court at a time.</p></article>
+        <article><span>01</span><h3>Scoring System</h3><p>A team scores a point whenever it wins a rally.</p></article>
+        <article><span>3/5</span><h3>Sets</h3><p>A standard match is best-of-five. The first team to win 3 sets wins the match.</p></article>
+        <article><span>25/15</span><h3>Set Points</h3><p>The first four sets are played to 25 points, while the fifth set is played to 15 points.</p></article>
+        <article><span>+2</span><h3>Two-Point Lead</h3><p>A team must win by at least 2 points. There is no point limit if the score is tied.</p></article>
+        <article><span>03</span><h3>Maximum Hits</h3><p>A team is allowed a maximum of 3 hits to return the ball over the net. A block does not count as one of the three hits.</p></article>
+        <article><span>IN</span><h3>Ball In</h3><p>The ball is considered in if it touches the boundary lines or lands inside the court.</p></article>
+        <article><span>OUT</span><h3>Ball Out</h3><p>The ball is out if it lands completely outside the boundary lines or touches an outside object.</p></article>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="quiz-wrap">
+        <div><p class="eyebrow">05 / KNOWLEDGE CHECK</p><h2>Ready for a<br><span>quick challenge?</span></h2><p>Answer these questions to review what you've learned about volleyball.</p><button class="primary-btn" id="startQuiz">Start the Quiz →</button></div>
+        <div class="quiz-card" id="quizCard"><div class="quiz-placeholder"><span>🏐</span><h3>Your quiz starts here.</h3><p>Press “Start the Quiz” when you're ready.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section conclusion-section">
+      <p class="eyebrow">THE GAME GOES ON</p>
+      <h2>More than a game.<br><span>A lesson in teamwork.</span></h2>
+      <p>Volleyball started as a simple recreational game in 1895 and developed into an internationally recognized sport. Today, it continues to promote teamwork, discipline, friendship, and sportsmanship around the world.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+      <div class="references"><h3>References</h3><ul>
+        <li>Fédération Internationale de Volleyball (FIVB). (n.d.). <em>History of Volleyball.</em></li>
+        <li>International Olympic Committee. (n.d.). <em>Volleyball: A Brief History.</em></li>
+        <li>International Olympic Committee. (n.d.). <em>History of Volleyball: From Humble Beginnings to a Global Sport.</em></li>
+        <li>International Volleyball Hall of Fame. (n.d.). <em>The Real History of Volleyball.</em></li>
+        <li>Fédération Internationale de Volleyball (FIVB). (n.d.). <em>History of Beach Volleyball.</em></li>
+      </ul><p class="source-note">Lesson content is based on the three volleyball materials provided for this website project.</p></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-ball">VB</span> VOLLEYBALL</a><p>LEARN • PRACTICE • PLAY</p><small>Educational website project</small></footer>
+  <button class="floating-top" id="floatingTop" aria-label="Back to top" title="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
